@@ -1,0 +1,8 @@
+name: ns-context-injector
+version: "0.1.0"
+description: >-
+  Inject per-profile AGENTS.md and files listed in context.additional_files
+  (config.yaml) into the system prompt at session-start prompt build.
+  NeuroSovereign local plugin; deployed in the gateway launch profile's
+  plugins/ directory and enabled via plugins.enabled.
+provides_hooks: []
